@@ -1,0 +1,20 @@
+{
+  "name": "simple-web-app",
+  "version": "1.0.0",
+  "description": "A simple web application example.",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "live-server src"
+  },
+  "keywords": [
+    "web",
+    "application",
+    "example"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "live-server": "^1.2.1"
+  }
+}
